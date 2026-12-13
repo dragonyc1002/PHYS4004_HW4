@@ -1,0 +1,214 @@
+\documentclass[12pt, a4paper]{article}
+\usepackage{float,graphicx} % Required for inserting images
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{physics}
+\usepackage{sectsty}
+\usepackage{enumitem}
+\usepackage{adjustbox}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{subcaption}
+
+\everymath{\displaystyle}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=blue,
+    pdftitle={Overleaf Example},
+    pdfpagemode=FullScreen,
+    }
+
+
+\sectionfont{\fontsize{14}{15}\selectfont}
+
+
+\linespread{1.50}
+\usepackage[margin=2.5cm, left=1.5cm, right=1.5cm]{geometry}
+
+\usepackage{xeCJK}
+\usepackage{fontspec}
+\setCJKmainfont{TW-Kai}
+
+\title{115-1 普通天文學 HW\#4}
+\date{}
+
+\begin{document}
+    \vspace*{-80pt}
+    {\let\newpage\relax\maketitle}
+    \vspace*{-80pt}
+\begin{center}
+    B15303016\quad 經濟一\quad 陳渙捷
+\end{center}
+
+\section{探索恆星結構}
+\begin{enumerate}[label=\textbf{1.\arabic*}]
+    \item Please refer the figure on \textbf{1.2}.
+    \item .
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{assets/Figure_1.png}\\
+            (Figure 1)
+        \end{figure}
+    \item .
+        \begin{figure}[H]
+            \captionsetup[subfloat]{labelformat=empty}
+            \centering
+            \subfloat[(Figure 2)]
+            {{\includegraphics[width=0.4\linewidth]{assets/Figure_2.png} }}%
+            \qquad
+            \subfloat[(Figure 3)]
+            {{\includegraphics[width=0.4\linewidth]{assets/Figure_3.png} }}%
+        \end{figure}
+
+    \item Overall, the size of star rises and the temperature of the star drops as time passes by. Actually the temperature initially rises by a bit then drops sharply. 
+    
+    % 1.5
+    \item .
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{assets/Figure_4.png}\\
+            (Figure 4)
+        \end{figure}
+
+    \item The star uses the pp chain as its primary energy source until $\text{Age} \approx 11.93\ [\text{Gyr}]$. After that, the CNO cycle dominates the energy source for a while, as shown in \textit{Figure 5}. I did two plots as the original one (the left one) did not sufficiently show the change at around $\text{Age} = 12\ [\text{Gyr}]$, so I made another one that zooms the curve around there.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{assets/Figure_5.png}\\
+            (Figure 5)
+        \end{figure}
+
+    % 1.7
+    \item Taking step 00065, since
+    \[ 
+        L_{\text{PP}} = 1.000834\ [L_\odot]
+    \]
+    \[
+        L_\nu = 6.180311 \times 10^{-8}\ [L_\odot].
+    \]
+    Therefore,
+    \[ 
+        L_\nu / L_{\text{PP}} \approx \boxed{6.175 \times 10^{-8}}.
+    \]
+    {\raggedleft\qed}
+
+    \item The nuclear fusion of Large mass stars is mostly led by the CNO cycle, consistent with the course's contents.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.8\linewidth]{assets/Figure_6.png}\\
+            (Figure 6)
+        \end{figure}
+
+    \item The star's luminosity is mostly provided by the nuclear fusion within $R \in [0, 1.7]\ [R_\odot]$, as illustrated.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.8\linewidth]{assets/Figure_7.png}\\
+            (Figure 7)
+        \end{figure}
+
+    \item As illustrated in the plot, 
+    \[
+        \epsilon_\text{CNO} / \epsilon_\text{nuc}\approx50\%
+    \]
+    when $R\approx2.98\ [R_\odot]$.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.8\linewidth]{assets/Figure_8.png}\\
+            (Figure 8)
+        \end{figure}
+
+    \item At $R\approx 2.98\ [R_\odot]$, $T\approx14.08\times10^6\ [K]$, which is quite close to $15\times10^6\ [K]$.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.8\linewidth]{assets/Figure_9.png}\\
+            (Figure 9)
+        \end{figure}
+
+    \item Like \textit{Figure 6}, this star gets most of its energy from the CNO cycle and has sharp shifts when its core runs out of hydrogen, though it lasts a bit longer (~8.13 vs. 7.34 million years), starts with higher pp chain output ($\sim$ 457 vs. $\sim$ 61 $L_\odot$), and reaches a higher late CNO peak ($\sim$ 526,000 vs. $\sim$ 95,000 $L_\odot$). Because it starts with fewer heavy elements, and more hydrogen ($X_c \approx 0.758$ vs. $0.699$), it has fewer CNO catalysts and needs a hotter core ($\log_{10} T_c \approx 7.67$ vs. $7.55$) to support itself against gravity, boosting early pp burning, extending its lifetime, and changing later burning stages.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{assets/Figure_10.png}\\
+            (Figure 10)
+        \end{figure}
+
+    \item Since I wrote the program for each figure in separated files, taking a screenshot for each of them would be a bit too messy. Thus, I pushed the source code onto GitHub. The source code of the figures in this homework is available \href{https://github.com/dragonyc1002/PHYS4004_HW4}{here}. In case the link fails, you may direct to GitHub: dragonyc1002/PHYS4004\_HW4 for the repository.
+\end{enumerate}
+\newpage
+
+\section{脈衝星的發現}
+\begin{enumerate}[label=\textbf{2.\arabic*}]
+    \item She used chart recorders to demonstrate the data collected.
+    
+    \item Hewish told her it was just interference, probably because she wired up the radio telescope wrongly.
+
+    \item Back in the '50s gender stereotype still exists. I could quite imagine the pressure Jocelyn once took when having her career on astronomy, not to mention when she made the discovery, how the press treated her; they did not regard her as a scientist, but rather treated her as if she was a secretary. I mean back in those days it's usual to see those kind of things happening everywhere, but it doesn't even make sense. She made the discovery, and her teacher took the results to publicise, without crediting Jocelyn enough. Later he even got the Nobel prize when Jocelyn was almost forgotten by people. That doesn't really make sense whatever. Quite hope that would not be happening in the future, though I doubt if that will really come true.
+\end{enumerate}
+\newpage
+
+\section{恆星光譜與表面溫度}
+\begin{enumerate}[label=\textbf{3.\arabic*}]
+    \item At $T\in(10000, 15000)\ [K]$ the hydrogens have mostly been ionised. To be more specific it is at around $T=12000\ [K]$ that the proportion of $\text{H}_\text{II}$ reaches $90\%$.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{assets/Figure_11.png}\\
+            (Figure 11)
+        \end{figure}
+
+    \item $\text{He}_\text{I}$ is the dominant source when $T < 16500\ [K]$, approx.; $\text{He}_\text{II}$ dominates when\\ $T\in(16500, 35500)\ [K]$, approx.; $\text{He}_\text{III}$ dominate when $T$ is greater than $35500\ [K]$ approx., as \textit{Figure 12} illustrates.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.7\linewidth]{assets/Figure_12.png}\\
+            (Figure 12)
+        \end{figure}
+
+    \item Let total hydrogen number density be $N_{\text{H,total}} = N_{\text{H}\,\text{I}} + N_{\text{H}\,\text{II}}$, with neutral hydrogen restricted to $n = 1$ and $n = 2$, so $N_{\text{H}\,\text{I}} = N_1 + N_2$. Using the Boltzmann and Saha equations,
+    \[
+        \frac{N_2}{N_1} = \frac{g_2}{g_1} e^{-(E_2 - E_1)/(k T)} = 4 e^{-10.2\,\text{eV}/(k T)}
+    \]
+    \[
+        \frac{N_{\text{H}\,\text{II}}}{N_{\text{H}\,\text{I}}} = \frac{2kT}{P_e}\frac{Z_{\text{II}}}{Z_{\text{I}}}\left(\frac{2\pi m_e kT}{h^2}\right)^{3/2} e^{-\chi_{\text{I}}/(kT)}
+    \]
+    Thus, the fraction of all hydrogen in the $n = 2$ state is,
+    \[
+        \frac{N_2}{N_{\text{H,total}}} = \frac{N_2}{N_{\text{H}\,\text{I}} + N_{\text{H}\,\text{II}}} = \frac{\dfrac{N_2}{N_{\text{H}\,\text{I}}}}{1 + \dfrac{N_{\text{H}\,\text{II}}}{N_{\text{H}\,\text{I}}}}, \qquad \text{where } \frac{N_2}{N_{\text{H}\,\text{I}}} = \frac{N_2 / N_1}{1 + N_2 / N_1}.
+    \]
+    \begin{enumerate}[label=\textbf{3.3.\arabic*}]
+        \item First, we obtain the Boltzmann excitation ratio,
+            \[
+                \frac{N_2}{N_1} = 4 \exp\left(-\frac{10.2\text{ eV}}{8.617333 \times 10^{-5}\text{ eV/K} \times 6000\text{ K}}\right) \approx 4 \exp(-19.7277) \approx 1.0825 \times 10^{-8}.
+            \]
+            Since $N_2 \ll N_1$, $\dfrac{N_2}{N_{\text{H}\,\text{I}}} \approx 1.0825 \times 10^{-8}$.
+            Then, we have the Saha ionization ratio,
+            \[
+                \frac{N_{\text{H}\,\text{II}}}{N_{\text{H}\,\text{I}}} \approx 2.3374 \times 10^{-4}.
+            \]
+            So the neutral hydrogen fraction is,
+            \[
+                \dfrac{N_{\text{H}\,\text{I}}}{N_{\text{H,total}}} = \dfrac{1}{1 + 2.3374 \times 10^{-4}} \approx 0.999766.
+            \]
+            Therefore, the fraction of total hydrogen in $n = 2$ is,
+            \[
+                \frac{N_2}{N_{\text{H,total}}} \approx \frac{1.0825 \times 10^{-8}}{1 + 2.3374 \times 10^{-4}} \approx \boxed{1.082 \times 10^{-8}}.
+            \]
+
+        \item .
+            \begin{figure}[H]
+                \centering
+                \includegraphics[width=0.6\linewidth]{assets/Figure_13.png}\\
+                (Figure 13)
+            \end{figure}
+            
+        \item The fraction $N_2 / N_{\text{H,total}}$ reaches its maximum near $T \approx 8671\text{ [K]}$ because it reflects the product of rising Boltzmann excitation and falling neutral-hydrogen survival from the Saha equation,
+        \[
+            \frac{N_2}{N_{\text{H,total}}} = \frac{N_2}{N_{\text{H}\,\text{I}}} \frac{1}{1 + N_{\text{H}\,\text{II}}/N_{\text{H}\,\text{I}}}.
+        \]
+        At low temperatures, the Saha ionization ratio is small so nearly all hydrogen remains neutral ($\text{H}\,\text{I}$), but the Boltzmann factor $\propto e^{-10.2\,\text{eV}/(kT)}$ is tiny, leaving few atoms excited to $n=2$. As temperature increases toward the peak, $N_2/N_1$ rises rapidly, boosting the $n=2$ population. At high temperatures, however, the Saha ionization ratio ($\propto T^{5/2} e^{-13.6\,\text{eV}/(kT)}$) surges and ionizes most hydrogen into $\text{H}\,\text{II}$, driving $\dfrac{1}{1 + N_{\text{H}\,\text{II}}/N_{\text{H}\,\text{I}}}$ toward zero and causing $N_2 / N_{\text{H,total}}$ to decline.
+    \end{enumerate}
+    \textbf{Remark.} I was interested in these two equations so I looked up for some information on Physics LibreTexts as well. (\href{https://phys.libretexts.org/Bookshelves/Astronomy__Cosmology/Stellar_Atmospheres_(Tatum)/08%3A_Boltzmann%27s_and_Saha%27s_Equations/8.06%3A_Saha%27s_Equation}{Saha equation}, \href{https://phys.libretexts.org/Bookshelves/Astronomy__Cosmology/Stellar_Atmospheres_(Tatum)/08%3A_Boltzmann%27s_and_Saha%27s_Equations/8.04%3A_Boltzmann%27s_Equation}{Boltzmann's equation})
+\end{enumerate}
+
+
+\end{document}
+
